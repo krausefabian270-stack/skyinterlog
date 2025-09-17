@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:urlset xmlns:ns0="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <ns0:url><ns0:loc>https://example.com/index.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/services.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/services-beratung.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/services-grundstruktur.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/services-enterprise.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/cases.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/case-creative-tools.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/case-data-tools.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/wer-bin-ich.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/lebenslauf.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/digitalisierung.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/blog.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/preise.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/faq.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/unternehmen.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/kontakt.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/impressum.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/privacy.html</ns0:loc></ns0:url>
+  <ns0:url><ns0:loc>https://example.com/agb.html</ns0:loc></ns0:url>
+<ns0:url><ns0:loc>/galerie.html</ns0:loc></ns0:url></ns0:urlset>
